@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eleazar Castaneda</title>
+    <link rel="stylesheet" href="style.css" />
+    <script
+      src="https://kit.fontawesome.com/60023c1fe8.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <section id="landing-page">
+      <nav>
+        <figure>
+          <img id="personal-logo" src="./assets/logo.svg" alt="" />
+        </figure>
+        <ul class="nav__link--list">
+          <li class="nav__link">
+            <a
+              href="#"
+              class="nav__link--anchor link__hover--effect link__hover-effect--black"
+              >About</a
+            >
+          </li>
+          <li class="nav__link">
+            <a
+              href="#"
+              class="nav__link--anchor link__hover--effect link__hover-effect--black"
+              >Project</a
+            >
+          </li>
+          <li class="nav__link">
+            <a
+              href="#"
+              class="nav__link--anchor link__hover--effect link__hover-effect--black"
+              >Contact</a
+            >
+          </li>
+          <li class="nav__link click">
+            <a
+              href="#"
+              class="nav__link--anchor link__hover--effect link__hover-effect--black"
+              ><i class="fa-solid fa-circle-half-stroke"></i
+            ></a>
+          </li>
+        </ul>
+      </nav>
+      <header class="header">
+        <div class="header__content">
+          <h1 class="title">Hey</h1>
+          <h1 class="title orange">I'm Eleazar.</h1>
+          <p class="header__para">
+            I'm a passionate
+            <b class="orange">Front-end Software Developer</b> with a love for
+            creating engaging and user-friendly web experiences.<br />
+            Heres more <b class="orange">About Me.</b>
+          </p>
+          <div class="social__list">
+            <a href="#" class="social__link click">
+              <i class="fa-brands fa-square-linkedin"></i></a>
+            <a href="#" class="social__link click">
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="#" class="social__link click">
+              <i class="fa-solid fa-file-pdf"></i>
+            </a>
+          </div>
+        </div>
+      </header>
+      <button class="mail__btn click">
+        <i class="fas fa-envelope"></i>
+      </button>
+      <a href="#projects" class="scroll">
+        <div class="scroll__icon click"></div>
+      </a>
+      <div class="modal">
+        <div class="modal__half modal__about">
+          <h3 class="modal__title modal__title--about">Here's a bit about me</h3>
+        <h4 class="modal__sub-title modal__sub-title--about">Frontend Software Engineer.</h4>
+      <p class="modal__para">
+        I'm a 37 your old American <b class="orange">frontend software engineer</b> with a great passion for developing websites with great <b class="orange">user experiences.</b>
+        <br> 
+        I currently create and build websites that capture's the users <b class="orange">attention to details</b> and <b class="orange">problem solve</b> everyday engineering issues with a talented team of experience like-minded software engineers.
+      </p>
+      <div class="modal__languages">
+        <figure class="modal__language">
+          <img class="modal__language--img" src="https://cdn.iconscout.com/icon/free/png-256/html-131-722685.png" alt "">
+          <span class="language__name">CSS</span>
+        </figure>
+        <figure class="modal__language">
+          <img class="modal__language--img" src="https://cdn.iconscout.com/icon/free/png-256/html-131-722685.png" alt "">
+          <span class="language__name">CSS</span>
+        </figure>
+        <figure class="modal__language">
+          <img class="modal__language--img" src="https://cdn.iconscout.com/icon/free/png-256/html-131-722685.png" alt "">
+          <span class="language__name">CSS</span>
+        </figure>
+        <figure class="modal__language">
+          <img class="modal__language--img" src="https://cdn.iconscout.com/icon/free/png-256/html-131-722685.png" alt "">
+          <span class="language__name">CSS</span>
+        </figure>
+      </div>
+      </div>
+        <div class="modal__half modal__contact">
+          <h3 class="modal__title modal__title--contact">Let's Have a Chat!</h3>
+          <h3 class="modal__sub-title modal__sub-title--contact">I am currently open to NEW Opportunities. Love to hear from you!</h3>
+          <form id="contact__form" action="">
+            <div class="form__item">
+              <label class="form__item--label">Name</label>
+              <input class="input" name="user_name" type="text" required></input>
+            </div>
+            <div class="form__item">
+              <label class="form__item--label">Email</label>
+              <input class="input" name="user_email" type="email" required></input>
+            </div>
+            <div class="form__item">
+              <label class="form__item--label">Message</label>
+              <textarea class="input" name="message" type="text" required></textarea>
+            </div>
+            <button id="contact__submit" class="form__submit">Send it my way
+            </button>
+          </form>
+          <div class="modal__overlay modal__overlay--loading">
+            <i class="fas fa-spinner"></i>
+          </div>
+          <div class="modal__overlay modal__overlay--success">
+            Thanks for the message! Looking forward to speaking to you soon.
+          </div>
+        </div>
+        <i class="fas fa-times modal__exit click"></i>
+      </div>
+    </section>
+    <section id="projects">
+      <div class="container">
+        <div class="row">
+        <h1 class="section__title">
+          Here are some of my <span class="orange">Projects</span>
+        </h1>
+        <ul class="project__list">
+          <li class="project">
+            <div class="project__wrapper">
+             <img src="./assets/blinker mockup.png" class="project__img" alt="">
+             <div class="project__wrapper--bg"></div>
+            <div class="project__description">
+              <h3 class="project__description--title">
+                Car Sales Projects
+              </h3>
+              <h4 class="project__description--sub-title"> Html, CSS, JavaScript, Vue, Vuex
+              </h4>
+              <p class="project__description--para">
+                This project is a car sales website that allows users to browse and purchase cars online. It features a user-friendly interface, advanced search functionality, and secure payment options.
+              </p>
+              <div class="project__description--links">
+                <a href="#" class="project__description--link">
+                  <i class="fa-brands fa-github"></i>
+                <a href="#" class="project__description--link">
+                  <i class="fas fa-link"></i>
+                </a>
+              </div>
+            </div>
+            </div>
+          </li>
+        </ul>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <div class="container">
+        <div class="row footer__row">
+
+        <figure>
+           <img class="footer__logo--img"src="./assets/logo.svg" alt="">
+        </figure>
+        <div class="footer__social--list">
+          <a href="#" class="
+          footer__social--link
+          link__hover--effect
+          link__hover--effect--white">
+          GitHub
+        </a>
+          <a href="#" class="
+          footer__social--link
+          link__hover--effect
+          link__hover--effect--white">
+          LinkedIn
+        </a>
+          <a href="#" class="
+          footer__social--link
+          link__hover--effect
+          link__hover--effect--white">
+          Contact
+        </a>
+          <a href="#" class="
+          footer__social--link
+          link__hover--effect
+          link__hover--effect--white">
+          Resume
+        </a>
+        </div>
+        <div class="footer__copyright">Copyright © 2026 Eleazar Castaneda</div>
+      </div>
+      </div>
+    </footer>
+  </body>
+</html>
